@@ -28,7 +28,12 @@ xpx_chain_sdk::NetworkIdentifier networkID = Mijin_Test;
 uint64_t driveSize = 1024; //MB
 uint16_t replicatorsCount = 5;
 
-auto prepareDriveTransaction = xpx_chain_sdk::CreatePrepareBcDriveTransaction(driveSize, 100, replicatorsCount, std::nullopt, std::nullopt, Mijin_Test);
+auto prepareDriveTransaction = xpx_chain_sdk::CreatePrepareBcDriveTransaction(driveSize, 
+100, 
+replicatorsCount, 
+std::nullopt, 
+std::nullopt, 
+Mijin_Test);
 ```
 
 ### Sign transaction
