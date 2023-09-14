@@ -1,7 +1,12 @@
 # Add drive
 ### Set verification fee
 ```cpp
-xpx_chain_sdk::Amount verificationFee = 100;
+#include <cpp-xpx-chain-sdk/include/xpxchaincpp/types.h>
+
+int main() {
+  xpx_chain_sdk::Amount verificationFee = 100;
+  return 0;
+}
 ```
 
 ### Set blockchain network identifier
