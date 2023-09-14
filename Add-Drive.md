@@ -30,3 +30,8 @@ uint16_t replicatorsCount = 5;
 
 auto prepareDriveTransaction = xpx_chain_sdk::CreatePrepareBcDriveTransaction(driveSize, 100, replicatorsCount, std::nullopt, std::nullopt, Mijin_Test);
 ```
+
+### Sign transaction
+```cpp
+
+```
