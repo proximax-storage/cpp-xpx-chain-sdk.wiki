@@ -48,10 +48,11 @@ int main() {
                                                                                 std::nullopt, 
                                                                                 std::nullopt, 
                                                                                 xpx_chain_sdk::NetworkIdentifier::Mijin_Test);
+  return 0;
 }
 ```
 
 ### Sign transaction
 ```cpp
-
+// How to create account?
 ```
