@@ -35,15 +35,20 @@ int main() {
 * fifth param - Deadline
 * sixth param - Network Identifier
 ```cpp
-uint64_t driveSize = 1024; //MB
-uint16_t replicatorsCount = 5;
+#include <cpp-xpx-chain-sdk/include/xpxchaincpp/types.h>
+#include <cpp-xpx-chain-sdk/src/sdk/model/transaction/create_transaction.h>
 
-auto prepareDriveTransaction = xpx_chain_sdk::CreatePrepareBcDriveTransaction(driveSize, 
-                                                                              100, 
-                                                                              replicatorsCount, 
-                                                                              std::nullopt, 
-                                                                              std::nullopt, 
-                                                                              xpx_chain_sdk::NetworkIdentifier::Mijin_Test);
+int main() {
+  uint64_t driveSize = 1024; //MB
+  uint16_t replicatorsCount = 5;
+
+  auto prepareDriveTransaction = xpx_chain_sdk::CreatePrepareBcDriveTransaction(driveSize, 
+                                                                                100, 
+                                                                                replicatorsCount, 
+                                                                                std::nullopt, 
+                                                                                std::nullopt, 
+                                                                                xpx_chain_sdk::NetworkIdentifier::Mijin_Test);
+}
 ```
 
 ### Sign transaction
