@@ -3,3 +3,29 @@
 ```cpp
 xpx_chain_sdk::Amount verificationFee = 100;
 ```
+
+### Set blockchain network identifier
+* Zero = 0
+* Mijin = 0x60
+* Mijin_Test = 0x90
+* Private = 0xC8
+* Private_Test = 0xB0
+* Public = 0xB8
+* Public_Test = 0xA8
+```cpp
+xpx_chain_sdk::NetworkIdentifier networkID = Mijin_Test;
+```
+
+### Create drive preparation transaction
+* first param - Size of drive
+* second param - Verification fee
+* third param - Number of replicators
+* fourth param - Maximum fee
+* fifth param - Deadline
+* sixth param - Network Identifier
+```cpp
+uint64_t driveSize = 1024; //MB
+uint16_t replicatorsCount = 5;
+
+auto prepareDriveTransaction = xpx_chain_sdk::CreatePrepareBcDriveTransaction(driveSize, 100, replicatorsCount, std::nullopt, std::nullopt, Mijin_Test);
+```
