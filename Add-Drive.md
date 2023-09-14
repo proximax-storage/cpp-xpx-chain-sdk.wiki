@@ -19,7 +19,12 @@ int main() {
   * Public = 0xB8
   * Public_Test = 0xA8
 ```cpp
-xpx_chain_sdk::NetworkIdentifier networkID = Mijin_Test;
+#include <cpp-xpx-chain-sdk/include/xpxchaincpp/types.h>
+
+int main() {
+  xpx_chain_sdk::NetworkIdentifier networkID = xpx_chain_sdk::NetworkIdentifier::Mijin_Test;
+  return 0;
+}
 ```
 
 ### Create drive preparation transaction
@@ -38,7 +43,7 @@ auto prepareDriveTransaction = xpx_chain_sdk::CreatePrepareBcDriveTransaction(dr
                                                                               replicatorsCount, 
                                                                               std::nullopt, 
                                                                               std::nullopt, 
-                                                                              Mijin_Test);
+                                                                              xpx_chain_sdk::NetworkIdentifier::Mijin_Test);
 ```
 
 ### Sign transaction
