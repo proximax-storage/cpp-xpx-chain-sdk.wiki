@@ -3,7 +3,8 @@
 ```cpp
 #include <cpp-xpx-chain-sdk/include/xpxchaincpp/types.h>
 
-int main() {
+int main() 
+{
   xpx_chain_sdk::Amount verificationFee = 100;
   return 0;
 }
@@ -21,7 +22,8 @@ int main() {
 ```cpp
 #include <cpp-xpx-chain-sdk/include/xpxchaincpp/types.h>
 
-int main() {
+int main() 
+{
   xpx_chain_sdk::NetworkIdentifier networkID = xpx_chain_sdk::NetworkIdentifier::Mijin_Test;
   return 0;
 }
@@ -38,7 +40,8 @@ int main() {
 #include <cpp-xpx-chain-sdk/include/xpxchaincpp/types.h>
 #include <cpp-xpx-chain-sdk/src/sdk/model/transaction/create_transaction.h>
 
-int main() {
+int main() 
+{
   uint64_t driveSize = 1024; //MB
   uint16_t replicatorsCount = 5;
 
