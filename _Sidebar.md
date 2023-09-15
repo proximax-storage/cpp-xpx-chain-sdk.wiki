@@ -1,3 +1,4 @@
 ### ProximaX Storage SDK for C++
 ![](https://cdn-images-1.medium.com/max/800/1*7V6dswj9R8S1gRESoONLUg.png)
 * [Home](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki)
+* [Setup](https://github.com/proximax-storage/cpp-xpx-chain-sdk/Setup)
