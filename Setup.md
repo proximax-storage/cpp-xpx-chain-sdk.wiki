@@ -1,0 +1,28 @@
+# Get cpp-xpx-chain-sdk
+```shell
+git clone git@github.com:proximax-storage/cpp-xpx-storage-sdk.git
+git submodule update --init --recursive --remote
+```
+
+## Build for Windows
+### Install CMake
+* Download the latest version of CMake from [here](https://cmake.org/download/)
+* Add C:\Program Files\CMake\bin to PATH in system variables
+
+### Install Conan
+* Download Conan from [here](https://conan.io/downloads.html)
+* Add C:\Program Files\Conan\conan to PATH in system variables
+
+### Install MinGW-W64
+* Download MSVCRT runtime GCC 12.1.0 version from [here](https://winlibs.com/)
+* Extract the zip file to C: drive
+* Add C:\mingw64\bin to PATH in system variables
+
+### Build cpp-xpx-chain-sdk
+* Change directory to cpp-xpx-chain-sdk and run the following in Command Prompt as administrator:
+```shell
+mkdir build
+cd build
+cmake -G "MinGW Makefiles" ..
+mingw32-make -j 6
+```
