@@ -26,3 +26,7 @@ cd build
 cmake -G "MinGW Makefiles" ..
 mingw32-make -j 6
 ```
+**IMPORTANT**: If default build profile does not exist, enter the command below and try building it again:
+```shell
+conan profile detect
+```
