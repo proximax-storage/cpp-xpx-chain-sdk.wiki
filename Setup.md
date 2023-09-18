@@ -30,3 +30,24 @@ mingw32-make -j 6
 ```shell
 conan profile detect
 ```
+
+## Build for Linux
+### Update Conan
+```shell
+pip install conan --upgrade
+```
+
+### Update conancenter
+```shell
+conan remote add conancenter https://center.conan.io
+```
+
+### Build cpp-xpx-chain-sdk
+* Change directory to cpp-xpx-chain-sdk and run the following in terminal:
+```shell
+mkdir build
+cd build
+cmake ..
+make -j 4
+sudo make install
+```
