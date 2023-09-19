@@ -12,13 +12,60 @@ int main()
   config.nodeAddress = "127.0.0.1";
   config.port = "3000";
   
-  std::string accountAddress = "SDHDCKRVH4NXSKIRX3M7PLPMP6F4O3Z3JUWKJHLB";
-  std::string publicKey = "E92978122F00698856910664C480E8F3C2FDF0A733F42970FBD58A5145BD6F21";
-  std::string privateKey = "7AA907C3D80B3815BE4B4E1470DEEE8BB83BFEB330B9A82197603D09BA947230";
-
   auto client = xpx_chain_sdk::getClient(config);
   auto height = client->blockchain()->getBlockchainHeight();
   std::cout << height << std::endl;
+  return 0;
+}
+```
+
+### Get Block info for a given block height
+* Following parameters required:
+  * Height - height of block to get info from
+```cpp
+#include <xpxchaincpp/sdk.h>
+#include <iostream>
+
+using namespace xpx_chain_sdk;
+
+int main() 
+{
+  xpx_chain_sdk::Config config = xpx_chain_sdk::GetConfig();
+  config.nodeAddress = "127.0.0.1";
+  config.port = "3000";
+  
+  auto client = xpx_chain_sdk::getClient(config);
+  auto height = client->blockchain()->getBlockchainHeight();
+  
+  auto block = client->blockchain()->getBlockByHeight(height);
+  std::cout << block.data.signature << std::endl;
+  return 0;
+}
+```
+
+Get an array of Block info for a given block height and limit
+* Following parameters required:
+  * Height - height of block to get info from
+  * Limit - how many block infos to return
+```cpp
+#include <xpxchaincpp/sdk.h>
+#include <iostream>
+
+using namespace xpx_chain_sdk;
+
+int main() 
+{
+  xpx_chain_sdk::Config config = xpx_chain_sdk::GetConfig();
+  config.nodeAddress = "127.0.0.1";
+  config.port = "3000";
+  
+  auto client = xpx_chain_sdk::getClient(config);
+  auto height = client->blockchain()->getBlockchainHeight();
+  
+  auto blocks = client->blockchain()->getBlockByHeightWithLimit(height - 1, 25).blocks;
+  for (auto& block: blocks) {
+    std::cout << block.data.signature << std::endl;
+  }
   return 0;
 }
 ```
