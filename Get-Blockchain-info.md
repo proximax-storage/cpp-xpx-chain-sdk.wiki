@@ -130,6 +130,7 @@ int main()
 ```cpp
 #include <xpxchaincpp/sdk.h>
 #include <iostream>
+#include <vector>
 
 using namespace xpx_chain_sdk;
 
