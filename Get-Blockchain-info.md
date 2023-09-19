@@ -73,21 +73,21 @@ int main()
 * Following parameters required:
   * Height - height of block to get info from
 * Return
-- block data
-  * Signature
-  * Timestamp
-  * Difficulty
-  * Fee multiplier
-  * Previous block hash
-  * Transactions hash
-  * Receipts hash
-  * State hash
-  * Beneficiary public key
-- block meta data
-  * Hash
-  * Generation hash
-  * Total fee
-  * Number of transactions
+  * block data
+    * Signature
+    * Timestamp
+    * Difficulty
+    * Fee multiplier
+    * Previous block hash
+    * Transactions hash
+    * Receipts hash
+    * State hash
+    * Beneficiary public key
+  * block meta data
+    * Hash
+    * Generation hash
+    * Total fee
+    * Number of transactions
 ```cpp
 #include <xpxchaincpp/sdk.h>
 #include <iostream>
