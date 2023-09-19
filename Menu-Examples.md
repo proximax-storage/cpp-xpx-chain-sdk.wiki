@@ -1,3 +1,13 @@
+### [Account gets](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Get-Account-info)
+
+- Get Account info for a given account ID
+- Get an array of Account info of multiple accounts
+- Get Account properties for a given account ID
+- Get an array of Account properties of multiple accounts
+- Get Multi-signatures account info for a given account ID
+- Get multi-signatures account graph info for a given account ID
+- Get an array of Account names of multiple accounts
+
 ### [Blockchain gets](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Get-Blockchain-info)
 
 - Get the current height of the chain
