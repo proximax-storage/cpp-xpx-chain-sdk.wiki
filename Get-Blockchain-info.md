@@ -43,7 +43,7 @@ int main()
 }
 ```
 
-### Get Storage info of the chain
+### Get the Storage info
 * Return - storage info class
   * Number of blocks
   * Number of transactions
