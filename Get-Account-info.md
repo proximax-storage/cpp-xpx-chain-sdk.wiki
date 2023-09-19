@@ -213,7 +213,7 @@ int main()
 }
 ```
 
-### Get an array of account names of multiple accounts
+### Get an array of Account names of multiple accounts
 * Following parameters required:
   * vector<string>Addresses - public addresses to get info from
 * Return - array of account names class
