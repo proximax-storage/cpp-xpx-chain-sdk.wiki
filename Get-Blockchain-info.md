@@ -72,7 +72,8 @@ int main()
 ### Get Block info for a given block height
 * Following parameters required:
   * Height - height of block to get info from
-* Return - block data class
+* Return
+- block data
   * Signature
   * Timestamp
   * Difficulty
@@ -82,6 +83,11 @@ int main()
   * Receipts hash
   * State hash
   * Beneficiary public key
+- block meta data
+  * Hash
+  * Generation hash
+  * Total fee
+  * Number of transactions
 ```cpp
 #include <xpxchaincpp/sdk.h>
 #include <iostream>
