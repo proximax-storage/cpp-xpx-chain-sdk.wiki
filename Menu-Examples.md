@@ -5,3 +5,11 @@
 - Get the Storage info
 - Get Block info for a given block height
 - Get an array of Block info for a given block height and limit
+
+### [Network gets](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Get-Network-info)
+
+- Get Network Config on current block height
+- Get Network Config for a given block height
+- Get Network info
+- Get Network version on current block height
+- Get Network version for a given block height
