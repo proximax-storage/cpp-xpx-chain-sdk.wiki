@@ -1,4 +1,5 @@
 ### Get the current height of the chain
+* Return - current height of the chain
 ```cpp
 #include <xpxchaincpp/sdk.h>
 #include <iostream>
@@ -19,6 +20,9 @@ int main()
 ```
 
 ### Get the current score of the chain
+* Return - score info class
+  * Highest score
+  * Lowest score
 ```cpp
 #include <xpxchaincpp/sdk.h>
 #include <iostream>
@@ -40,7 +44,7 @@ int main()
 ```
 
 ### Get Storage info of the chain
-* Return - storage info
+* Return - storage info class
   * Number of blocks
   * Number of transactions
   * Number of accounts
@@ -68,6 +72,16 @@ int main()
 ### Get Block info for a given block height
 * Following parameters required:
   * Height - height of block to get info from
+* Return - block data class
+  * Signature
+  * Timestamp
+  * Difficulty
+  * Fee multiplier
+  * Previous block hash
+  * Transactions hash
+  * Receipts hash
+  * State hash
+  * Beneficiary public key
 ```cpp
 #include <xpxchaincpp/sdk.h>
 #include <iostream>
@@ -85,7 +99,14 @@ int main()
   
   auto block = client->blockchain()->getBlockByHeight(height);
   std::cout << block.data.signature << std::endl;
-  std::cout << client->blockchain
+  std::cout << block.data.timestamp << std::endl;
+  std::cout << block.data.difficulty << std::endl;
+  std::cout << block.data.feeMultiplier << std::endl;
+  std::cout << block.data.previousBlockHash << std::endl;
+  std::cout << block.data.blockTransactionsHash << std::endl;
+  std::cout << block.data.blockReceiptHash << std::endl;
+  std::cout << block.data.stateHash << std::endl;
+  std::cout << block.data.beneficiaryPublicKey << std::endl;
   return 0;
 }
 ```
