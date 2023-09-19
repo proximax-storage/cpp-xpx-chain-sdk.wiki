@@ -136,7 +136,7 @@ int main()
 }
 ```
 
-### Get Multi-signatures account info for a given account ID
+### Get multi-signatures account info for a given account ID
 * Following parameters required:
   * Address - public address to get info from
 * Return - multi-signatures info class
@@ -213,7 +213,7 @@ int main()
 }
 ```
 
-### Get Account names of multiple accounts
+### Get an array of account names of multiple accounts
 * Following parameters required:
   * vector<string>Addresses - public addresses to get info from
 * Return - array of account names class
