@@ -1,4 +1,4 @@
-### Get Account info of an account
+### Get Account info of for a given account ID
 * Following parameters required:
   * Address - public address to get info from
 * Return - account info class
@@ -68,13 +68,16 @@ int main()
 }
 ```
 
-### Get Account properties of an account
+### Get Account properties for a given account ID
 * Following parameters required:
   * Address - public address to get info from
 * Return - property class
+  * Address
+  * Array of properties
 ```cpp
 #include <xpxchaincpp/sdk.h>
 #include <iostream>
+#include <vector>
 
 using namespace xpx_chain_sdk;
 
@@ -87,7 +90,156 @@ int main()
   std::string accountAddress = "SDHDCKRVH4NXSKIRX3M7PLPMP6F4O3Z3JUWKJHLB";
 
   auto client = xpx_chain_sdk::getClient(config);
+  auto accountProperties = client->account()->getAccountProperties(accountAddress);
+  std::cout << accountProperties.address << std::endl;
+  
+  auto properties = accountProperties.properties;
+  for (auto& property : properties) {
+    std::cout << property.propertyType << std::endl;
+  }
+  return 0;
+}
+```
 
+### Get an array of Account properties of multiple accounts
+* Following parameters required:
+  * vector<string>Addresses - public addresses to get info from
+* Return - array of account properties class
+```cpp
+#include <xpxchaincpp/sdk.h>
+#include <iostream>
+#include <vector>
+
+using namespace xpx_chain_sdk;
+
+int main() 
+{
+  xpx_chain_sdk::Config config = xpx_chain_sdk::GetConfig();
+  config.nodeAddress = "127.0.0.1";
+  config.port = "3000";
+  
+  std::string accountAddress1 = "SDHDCKRVH4NXSKIRX3M7PLPMP6F4O3Z3JUWKJHLB";
+  std::string accountAddress2 = "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA";
+
+  auto client = xpx_chain_sdk::getClient(config);
+  std::vector<std::string> accountAddresses{accountAddress1, accountAddress2};
+  auto accountsProperties = client->account()->getAccountsProperties(accountAddresses).accountProperties;
+
+  for (auto& accountProperty: accountsProperties) {
+    auto properties = accountProperty.properties;
+  }
+
+  for (auto& property : properties) {
+    std::cout << property.propertyType << std::endl;
+  }
+  return 0;
+}
+```
+
+### Get Multi-signatures account info for a given account ID
+* Following parameters required:
+  * Address - public address to get info from
+* Return - multi-signatures info class
+  * Account
+  * Address of the account
+  * Minimum approval
+  * Minimum removal
+  * Array of cosignatories
+  * Array of multi-signatures accounts
+```cpp
+#include <xpxchaincpp/sdk.h>
+#include <iostream>
+#include <vector>
+
+using namespace xpx_chain_sdk;
+
+int main() 
+{
+  xpx_chain_sdk::Config config = xpx_chain_sdk::GetConfig();
+  config.nodeAddress = "127.0.0.1";
+  config.port = "3000";
+  
+  std::string accountAddress = "SDHDCKRVH4NXSKIRX3M7PLPMP6F4O3Z3JUWKJHLB";
+
+  auto client = xpx_chain_sdk::getClient(config);
+  auto multisigInfo = client->account()->getMultisigInfo(accountAddress);
+  std::cout << multisigInfo.account << std::endl;
+  std::cout << multisigInfo.accountAddress << std::endl;
+  std::cout << multisigInfo.minApproval << std::endl;
+  std::cout << multisigInfo.minRemoval << std::endl;
+
+  auto cosignatories = multisigInfo.cosignatories;
+  auto multisigAccounts = multisigInfo.multisigAccounts;
+
+  for (auto& cosignatory : cosignatories) {
+    std::cout << cosignatory << std::endl;
+  }
+
+  for (auto& multisigAccount : multisigAccounts) {
+    std::cout << multisigAccount << std::endl;
+  }
+  return 0;
+}
+```
+
+### Get multi-signatures account graph info for a given account ID
+* Following parameters required:
+  * Address - public address to get info from
+* Return - multi-signatures graph class
+  * Array of multi-signatures level class
+```cpp
+#include <xpxchaincpp/sdk.h>
+#include <iostream>
+#include <vector>
+
+using namespace xpx_chain_sdk;
+
+int main() 
+{
+  xpx_chain_sdk::Config config = xpx_chain_sdk::GetConfig();
+  config.nodeAddress = "127.0.0.1";
+  config.port = "3000";
+  
+  std::string accountAddress = "SDHDCKRVH4NXSKIRX3M7PLPMP6F4O3Z3JUWKJHLB";
+
+  auto client = xpx_chain_sdk::getClient(config);
+  auto multisigGraph = client->account()->getMultisigAccountGraphInfo(accountAddress);
+  auto multisigLevels = multisigGraph.multisigLevels;
+  
+  for (auto& multisigLevel : multisigLevels) {
+    std::cout << multisigLevel.level << std::endl;
+  }
+  return 0;
+}
+```
+
+### Get Account names of multiple accounts
+* Following parameters required:
+  * vector<string>Addresses - public addresses to get info from
+* Return - array of account names class
+```cpp
+#include <xpxchaincpp/sdk.h>
+#include <iostream>
+#include <vector>
+
+using namespace xpx_chain_sdk;
+
+int main() 
+{
+  xpx_chain_sdk::Config config = xpx_chain_sdk::GetConfig();
+  config.nodeAddress = "127.0.0.1";
+  config.port = "3000";
+  
+  std::string accountAddress1 = "SDHDCKRVH4NXSKIRX3M7PLPMP6F4O3Z3JUWKJHLB";
+  std::string accountAddress2 = "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA";
+
+  auto client = xpx_chain_sdk::getClient(config);
+  std::vector<std::string> accountAddresses{accountAddress1, accountAddress2};
+  auto accountNames = client->account()->getAccountNames(accountAddresses).names;
+
+  for (auto& accountName : accountNames) {
+    std::cout << accountName.address << std::endl;
+  }
   return 0;
 }
 ```
