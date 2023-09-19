@@ -72,7 +72,7 @@ int main()
 ### Get Block info for a given block height
 * Following parameters required:
   * Height - height of block to get info from
-* Return
+* Return - block class
   * block data
     * Signature
     * Timestamp
@@ -113,6 +113,11 @@ int main()
   std::cout << block.data.blockReceiptHash << std::endl;
   std::cout << block.data.stateHash << std::endl;
   std::cout << block.data.beneficiaryPublicKey << std::endl;
+
+  std::cout << block.meta.hash << std::endl;
+  std::cout << block.meta.generationHash << std::endl;
+  std::cout << block.meta.totalFee << std::endl;
+  std::cout << block.meta.numTransactions << std::endl;
   return 0;
 }
 ```
@@ -121,6 +126,7 @@ int main()
 * Following parameters required:
   * Height - height of block to get info from
   * Limit - how many block infos to return
+* Return - array of block class
 ```cpp
 #include <xpxchaincpp/sdk.h>
 #include <iostream>
@@ -139,27 +145,8 @@ int main()
   auto blocks = client->blockchain()->getBlockByHeightWithLimit(height - 1, 25).blocks;
   for (auto& block: blocks) {
     std::cout << block.data.signature << std::endl;
+    std::cout << block.data.hash << std::endl;
   }
-  return 0;
-}
-```
-
-### Get transactions from a block
-```cpp
-#include <xpxchaincpp/sdk.h>
-#include <iostream>
-
-using namespace xpx_chain_sdk;
-
-int main() 
-{
-  xpx_chain_sdk::Config config = xpx_chain_sdk::GetConfig();
-  config.nodeAddress = "127.0.0.1";
-  config.port = "3000";
-  
-  auto client = xpx_chain_sdk::getClient(config);
-  auto height = client->blockchain()->getBlockchainHeight();
-  
   return 0;
 }
 ```
