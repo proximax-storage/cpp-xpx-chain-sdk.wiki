@@ -51,3 +51,15 @@ cmake ..
 make -j 4
 sudo make install
 ```
+
+## Usage
+Use the following command to find shared or static version of XPX-CHAIN-SDK library built:
+```cmake
+find_package(cpp-xpx-chain-sdk)
+```
+
+or
+
+```cmake
+find_package(cpp-xpx-chain-sdk-static)
+```
