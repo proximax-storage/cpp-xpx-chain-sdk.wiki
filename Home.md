@@ -10,5 +10,5 @@ The ProximaX Chain C++ SDK works as a C++ library to interact with the Sirius Bl
 ## Notes
 * To compile with C++17, run following command as such:
 ```shell
-g++ -std=c++17 hello_world.cpp
+g++ -std=c++17 demo.cpp -o demo
 ```
