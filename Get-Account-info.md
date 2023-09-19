@@ -1,4 +1,4 @@
-### Get Account info of for a given account ID
+### Get Account info for a given account ID
 * Following parameters required:
   * Address - public address to get info from
 * Return - account info class
