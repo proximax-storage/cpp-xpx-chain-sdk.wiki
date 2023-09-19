@@ -3,5 +3,6 @@
 * [Home](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki)
 * [Setup](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Setup)
 * [Examples](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Menu-Examples)
+  * [Get Account info](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Get-Account-info)
   * [Get Blockchain info](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Get-Blockchain-info)
   * [Get Network info](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Get-Network-info)
