@@ -170,3 +170,35 @@ int main()
   return 0;
 }
 ```
+
+### Get an array of Namespace name of multiple namespaces
+* Following parameters required:
+  * **vector\<string\>NamespaceIDs** - namespace identifiers to get info from
+* Return - array of namespace name class
+```cpp
+#include <xpxchaincpp/sdk.h>
+#include <iostream>
+#include <vector>
+
+using namespace xpx_chain_sdk;
+
+int main() 
+{
+  xpx_chain_sdk::Config config = xpx_chain_sdk::GetConfig();
+  config.nodeAddress = "127.0.0.1";
+  config.port = "3000";
+  
+  std::string accountAddress = "SDHDCKRVH4NXSKIRX3M7PLPMP6F4O3Z3JUWKJHLB";
+
+  auto client = xpx_chain_sdk::getClient(config);
+  auto namespaceInfos = client->namespaces()->getNamespaceInfoByAccount(accountAddress).namespaceInfos;
+  
+  std::vector<std::string> namespaceIDs{namespaceInfos[0].meta.id, namespaceInfos[1].meta.id};
+
+  auto namespaceNames = client->namespaces()->getNamespaceNames(namespaceIDs).names;
+  for (auto& namespaceName : namespaceNames) {
+    std::cout << namespaceName.name << std::endl;
+  }
+  return 0;
+}
+```
