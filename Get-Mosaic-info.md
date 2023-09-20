@@ -45,7 +45,7 @@ int main()
 
 ### Get an array of Mosaic info of multiple Mosaics
 * Following parameters required:
-  * **vector<string>MosaicID** - mosaic identifier
+  * vector<string>MosaicID - mosaic identifier
 * Return - mosaic info class
   * mosaic data
     * Mosaic ID
