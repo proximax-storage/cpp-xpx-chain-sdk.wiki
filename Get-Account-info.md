@@ -1,4 +1,4 @@
-### Get Account info for a given account ID
+### Get Account info for a given Account ID
 * Following parameters required:
   * **Address** - public address to get info from
 * Return - account info class
@@ -68,7 +68,7 @@ int main()
 }
 ```
 
-### Get Account properties for a given account ID
+### Get Account properties for a given Account ID
 * Following parameters required:
   * **Address** - public address to get info from
 * Return - property class
@@ -136,7 +136,7 @@ int main()
 }
 ```
 
-### Get multi-signatures account info for a given account ID
+### Get multi-signatures account info for a given Account ID
 * Following parameters required:
   * **Address** - public address to get info from
 * Return - multi-signatures info class
@@ -182,7 +182,7 @@ int main()
 }
 ```
 
-### Get multi-signatures account graph info for a given account ID
+### Get multi-signatures account graph info for a given Account ID
 * Following parameters required:
   * **Address** - public address to get info from
 * Return - multi-signatures graph class
