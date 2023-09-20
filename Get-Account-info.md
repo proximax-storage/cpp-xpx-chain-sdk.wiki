@@ -55,7 +55,7 @@ int main()
   config.port = "3000";
   
   std::string accountAddress1 = "SDHDCKRVH4NXSKIRX3M7PLPMP6F4O3Z3JUWKJHLB";
-  std::string accountAddress2 = "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA";
+  std::string accountAddress2 = "0455F5326D5C380115E4BAE4B6EB2CEF4F83C3E5C4517494BFE11F5554135CF7";
 
   auto client = xpx_chain_sdk::getClient(config);
   std::vector<std::string> accountAddresses{accountAddress1, accountAddress2};
@@ -119,7 +119,7 @@ int main()
   config.port = "3000";
   
   std::string accountAddress1 = "SDHDCKRVH4NXSKIRX3M7PLPMP6F4O3Z3JUWKJHLB";
-  std::string accountAddress2 = "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA";
+  std::string accountAddress2 = "0455F5326D5C380115E4BAE4B6EB2CEF4F83C3E5C4517494BFE11F5554135CF7";
 
   auto client = xpx_chain_sdk::getClient(config);
   std::vector<std::string> accountAddresses{accountAddress1, accountAddress2};
@@ -231,7 +231,7 @@ int main()
   config.port = "3000";
   
   std::string accountAddress1 = "SDHDCKRVH4NXSKIRX3M7PLPMP6F4O3Z3JUWKJHLB";
-  std::string accountAddress2 = "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA";
+  std::string accountAddress2 = "0455F5326D5C380115E4BAE4B6EB2CEF4F83C3E5C4517494BFE11F5554135CF7";
 
   auto client = xpx_chain_sdk::getClient(config);
   std::vector<std::string> accountAddresses{accountAddress1, accountAddress2};
