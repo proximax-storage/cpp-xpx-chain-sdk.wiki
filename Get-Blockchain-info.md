@@ -71,7 +71,7 @@ int main()
 
 ### Get Block info for a given block height
 * Following parameters required:
-  * Height - height of block to get info from
+  * **Height** - height of block to get info from
 * Return - block class
   * block data
     * Signature
@@ -124,8 +124,8 @@ int main()
 
 ### Get an array of Block info for a given block height and limit
 * Following parameters required:
-  * Height - height of block to get info from
-  * Limit - how many block infos to return
+  * **Height** - height of block to get info from
+  * **Limit** - how many block infos to return
 * Return - array of block class
 ```cpp
 #include <xpxchaincpp/sdk.h>
