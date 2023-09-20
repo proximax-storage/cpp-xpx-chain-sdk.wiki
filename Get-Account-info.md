@@ -39,7 +39,7 @@ int main()
 
 ### Get an array of Account info of multiple accounts
 * Following parameters required:
-  * **vector<string>Addresses** - public addresses to get info from
+  * **vector\<string\>Addresses** - public addresses to get info from
 * Return - array of account info class
 ```cpp
 #include <xpxchaincpp/sdk.h>
@@ -103,7 +103,7 @@ int main()
 
 ### Get an array of Account properties of multiple accounts
 * Following parameters required:
-  * **vector<string>Addresses** - public addresses to get info from
+  * **vector\<string\>Addresses** - public addresses to get info from
 * Return - array of account properties class
 ```cpp
 #include <xpxchaincpp/sdk.h>
@@ -215,7 +215,7 @@ int main()
 
 ### Get an array of Account names of multiple accounts
 * Following parameters required:
-  * **vector<string>Addresses** - public addresses to get info from
+  * **vector\<string\>Addresses** - public addresses to get info from
 * Return - array of account names class
 ```cpp
 #include <xpxchaincpp/sdk.h>
