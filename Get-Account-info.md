@@ -1,6 +1,6 @@
 ### Get Account info for a given account ID
 * Following parameters required:
-  * Address - public address to get info from
+  * **Address** - public address to get info from
 * Return - account info class
   * Address
   * Height of address
@@ -39,7 +39,7 @@ int main()
 
 ### Get an array of Account info of multiple accounts
 * Following parameters required:
-  * vector<string>Addresses - public addresses to get info from
+  * **vector<string>Addresses** - public addresses to get info from
 * Return - array of account info class
 ```cpp
 #include <xpxchaincpp/sdk.h>
@@ -70,7 +70,7 @@ int main()
 
 ### Get Account properties for a given account ID
 * Following parameters required:
-  * Address - public address to get info from
+  * **Address** - public address to get info from
 * Return - property class
   * Address
   * Array of properties
@@ -103,7 +103,7 @@ int main()
 
 ### Get an array of Account properties of multiple accounts
 * Following parameters required:
-  * vector<string>Addresses - public addresses to get info from
+  * **vector<string>Addresses** - public addresses to get info from
 * Return - array of account properties class
 ```cpp
 #include <xpxchaincpp/sdk.h>
@@ -138,7 +138,7 @@ int main()
 
 ### Get multi-signatures account info for a given account ID
 * Following parameters required:
-  * Address - public address to get info from
+  * **Address** - public address to get info from
 * Return - multi-signatures info class
   * Account
   * Address of the account
@@ -184,7 +184,7 @@ int main()
 
 ### Get multi-signatures account graph info for a given account ID
 * Following parameters required:
-  * Address - public address to get info from
+  * **Address** - public address to get info from
 * Return - multi-signatures graph class
   * Array of multi-signatures level class
 ```cpp
@@ -215,7 +215,7 @@ int main()
 
 ### Get an array of Account names of multiple accounts
 * Following parameters required:
-  * vector<string>Addresses - public addresses to get info from
+  * **vector<string>Addresses** - public addresses to get info from
 * Return - array of account names class
 ```cpp
 #include <xpxchaincpp/sdk.h>
