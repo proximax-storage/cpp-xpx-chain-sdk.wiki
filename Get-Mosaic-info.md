@@ -1,4 +1,4 @@
-### Get Mosaic info
+### Get Mosaic info for a given Mosaic ID
 * Following parameters required:
   * **MosaicID** - mosaic identifier
 * Return - mosaic info class
@@ -22,11 +22,68 @@ int main()
   config.nodeAddress = "127.0.0.1";
   config.port = "3000";
   
+  std::string accountAddress = "SDHDCKRVH4NXSKIRX3M7PLPMP6F4O3Z3JUWKJHLB";
+
   auto client = xpx_chain_sdk::getClient(config);
-  auto networkConfig = client->mosaics()->getMosaicInfo()
-  std::cout << networkConfig.data.height << std::endl;
-  std::cout << networkConfig.data.config << std::endl;
-  std::cout << networkConfig.data.supportedEntityVersions << std::endl;
+  auto mosaicID = client->account()->getAccountInfo(accountAddress).mosaics[0];
+
+  auto mosaicInfo = client->mosaics()->getMosaicInfo(mosaicID);
+  std::cout << mosaicInfo.data.mosaicID << std::endl;
+  std::cout << mosaicInfo.data.amount << std::endl;
+  std::cout << mosaicInfo.data.height << std::endl;
+  std::cout << mosaicInfo.data.owner << std::endl;
+
+  auto mosaicProperties = mosaicInfo.data.properties;
+  for (auto& mosaicProperty : mosaicProperties) {
+    std::cout << mosaicProperty.id << std::endl;
+  }
+
+  std::cout << mosaicInfo.meta.id << std::endl;
+  return 0;
+}
+```
+
+### Get an array of Mosaic info of multiple Mosaics
+* Following parameters required:
+  * **vector<string>MosaicID** - mosaic identifier
+* Return - mosaic info class
+  * mosaic data
+    * Mosaic ID
+    * Amount
+    * Height
+    * Owner
+    * Array of Mosaic properties
+  * mosaic meta data
+    * ID
+```cpp
+#include <xpxchaincpp/sdk.h>
+#include <iostream>
+
+using namespace xpx_chain_sdk;
+
+int main() 
+{
+  xpx_chain_sdk::Config config = xpx_chain_sdk::GetConfig();
+  config.nodeAddress = "127.0.0.1";
+  config.port = "3000";
+  
+  std::string accountAddress = "SDHDCKRVH4NXSKIRX3M7PLPMP6F4O3Z3JUWKJHLB";
+
+  auto client = xpx_chain_sdk::getClient(config);
+  auto mosaicID = client->account()->getAccountInfo(accountAddress).mosaics[0];
+
+  auto mosaicInfo = client->mosaics()->getMosaicInfo(mosaicID);
+  std::cout << mosaicInfo.data.mosaicID << std::endl;
+  std::cout << mosaicInfo.data.amount << std::endl;
+  std::cout << mosaicInfo.data.height << std::endl;
+  std::cout << mosaicInfo.data.owner << std::endl;
+
+  auto mosaicProperties = mosaicInfo.data.properties;
+  for (auto& mosaicProperty : mosaicProperties) {
+    std::cout << mosaicProperty.id << std::endl;
+  }
+
+  std::cout << mosaicInfo.meta.id << std::endl;
   return 0;
 }
 ```
