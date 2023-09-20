@@ -103,16 +103,14 @@ int main()
   std::cout << namespaceInfo.data.level1 << std::endl;
   std::cout << namespaceInfo.data.level2 << std::endl;
   std::cout << namespaceInfo.data.type << std::endl;
-  std::cout << namespaceInfo.data.type << std::endl;
-  std::cout << namespaceInfo.data.type << std::endl;
+  std::cout << namespaceInfo.data.alias.type << std::endl;
+  std::cout << namespaceInfo.data.alias.mosaicId << std::endl;  
+  std::cout << namespaceInfo.data.alias.address << std::endl;
   std::cout << namespaceInfo.data.parentId << std::endl;
 
-  auto mosaicProperties = mosaicInfo.data.properties;
-  for (auto& mosaicProperty : mosaicProperties) {
-    std::cout << mosaicProperty.id << std::endl;
-  }
-
-  std::cout << mosaicInfo.meta.id << std::endl;
+  std::cout << namespaceInfo.meta.active << std::endl;
+  std::cout << namespaceInfo.meta.index << std::endl;
+  std::cout << namespaceInfo.meta.id << std::endl;
   return 0;
 }
 ```
