@@ -1,6 +1,6 @@
 ### Get Mosaic info
 * Following parameters required:
-  * MosaicID - mosaic identifier
+  * **MosaicID** - mosaic identifier
 * Return - mosaic info class
   * mosaic data
     * Mosaic ID
