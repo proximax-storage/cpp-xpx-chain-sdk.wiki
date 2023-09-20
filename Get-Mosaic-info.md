@@ -25,7 +25,7 @@ int main()
   std::string accountAddress = "SDHDCKRVH4NXSKIRX3M7PLPMP6F4O3Z3JUWKJHLB";
 
   auto client = xpx_chain_sdk::getClient(config);
-  auto mosaicID = client->account()->getAccountInfo(accountAddress).mosaics[0];
+  auto mosaicID = client->account()->getAccountInfo(accountAddress).mosaics[0].id;
 
   auto mosaicInfo = client->mosaics()->getMosaicInfo(mosaicID);
   std::cout << mosaicInfo.data.mosaicID << std::endl;
