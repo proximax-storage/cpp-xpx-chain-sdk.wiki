@@ -114,3 +114,59 @@ int main()
   return 0;
 }
 ```
+
+### Get Namespace info for a given Hex ID
+* Following parameters required:
+  * **HexID** - hex identifier to get info from
+* Return - namespace info class
+  * namespace data
+    * Owner
+    * Owner address
+    * Starting height
+    * Ending height
+    * Depth
+    * Level 0, Level 1, Level 2
+    * Type
+    * Alias
+    * Parent ID
+  * mosaic meta data
+    * IsActive?
+    * Index
+    * ID
+```cpp
+#include <xpxchaincpp/sdk.h>
+#include <iostream>
+
+using namespace xpx_chain_sdk;
+
+int main() 
+{
+  xpx_chain_sdk::Config config = xpx_chain_sdk::GetConfig();
+  config.nodeAddress = "127.0.0.1";
+  config.port = "3000";
+  
+  std::string hexID = "";
+
+  auto client = xpx_chain_sdk::getClient(config);
+  auto namespaceInfo = client->namespaces()->getNamespaceInfoByHexId(hexID);
+  
+  std::cout << namespaceInfo.data.owner << std::endl;
+  std::cout << namespaceInfo.data.ownerAddress << std::endl;
+  std::cout << namespaceInfo.data.startHeight << std::endl;
+  std::cout << namespaceInfo.data.endHeight << std::endl;
+  std::cout << namespaceInfo.data.depth << std::endl;
+  std::cout << namespaceInfo.data.level0 << std::endl;
+  std::cout << namespaceInfo.data.level1 << std::endl;
+  std::cout << namespaceInfo.data.level2 << std::endl;
+  std::cout << namespaceInfo.data.type << std::endl;
+  std::cout << namespaceInfo.data.alias.type << std::endl;
+  std::cout << namespaceInfo.data.alias.mosaicId << std::endl;  
+  std::cout << namespaceInfo.data.alias.address << std::endl;
+  std::cout << namespaceInfo.data.parentId << std::endl;
+
+  std::cout << namespaceInfo.meta.active << std::endl;
+  std::cout << namespaceInfo.meta.index << std::endl;
+  std::cout << namespaceInfo.meta.id << std::endl;
+  return 0;
+}
+```
