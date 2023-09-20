@@ -8,3 +8,4 @@
   * [Get Mosaic info](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Get-Mosaic-info)
   * [Get Namespace info](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Get-Namespace-info)
   * [Get Network info](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Get-Network-info)
+  * [Get Liquidity Provider info](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Get-Liquidity-Provider-info)
