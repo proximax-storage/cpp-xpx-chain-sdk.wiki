@@ -26,7 +26,7 @@ int main()
 
 ### Get Network Config for a given block height
 * Following parameters required:
-  * Height - height of block to get info from
+  * **Height** - height of block to get info from
 * Return - network config data class
   * Height
   * Config
@@ -104,7 +104,7 @@ int main()
 
 ### Get Network version for a given block height
 * Following parameters required:
-  * Height - height of block to get info from
+  * **Height** - height of block to get info from
 * Return - network version data class
   * Height
   * Version
