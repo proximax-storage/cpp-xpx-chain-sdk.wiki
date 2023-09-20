@@ -52,3 +52,42 @@ int main()
   return 0;
 }
 ```
+
+### Get Liquidity Provider page
+* Return - liquidity provider page class
+  * multiple liquidity providers
+    * Array of liquidity provider class
+  * pagination
+    * Total entries
+    * Page number
+    * Page size
+    * Total pages
+```cpp
+#include <xpxchaincpp/sdk.h>
+#include <iostream>
+
+using namespace xpx_chain_sdk;
+
+int main() 
+{
+  xpx_chain_sdk::Config config = xpx_chain_sdk::GetConfig();
+  config.nodeAddress = "127.0.0.1";
+  config.port = "3000";
+  
+  std::string key = "";
+
+  auto client = xpx_chain_sdk::getClient(config);
+  auto liquidityProviderPage = client->liquidityProvider()->getLiquidityProviders();
+  auto liquidityProviders = liquidityProviderPage.data.liquidityProviders;
+
+  for (auto& liquidityProvider : liquidityProviders) {
+    std::cout << liquidityProvider.data.mosaicId << std::endl;
+  }
+
+  std::cout << liquidityProviderPage.pagination.totalEntries << std::endl;
+  std::cout << liquidityProviderPage.pagination.pageNumber << std::endl;
+  std::cout << liquidityProviderPage.pagination.pageSize << std::endl;
+  std::cout << liquidityProviderPage.pagination.totalPages << std::endl;
+  return 0;
+}
+```
