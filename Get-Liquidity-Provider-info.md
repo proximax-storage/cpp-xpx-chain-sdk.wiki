@@ -53,7 +53,7 @@ int main()
 }
 ```
 
-### Get Liquidity Provider page
+### Get Liquidity Provider pagination info
 * Return - liquidity provider page class
   * multiple liquidity providers
     * Array of liquidity provider class
