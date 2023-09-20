@@ -22,6 +22,14 @@
 - Get an array of Mosaic info of multiple Mosaics
 - Get an array of Mosaic name of multiple Mosaics
 
+### [Namespace gets](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Get-Namespace-info)
+
+- Get Namespace info for a given Account ID
+- Get an array of Namespace info of multiple accounts
+- Get Namespace info for a given Namespace ID
+- Get Namespace info for a given Hex ID
+- Get an array of Namespace name of multiple namespaces
+
 ### [Network gets](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Get-Network-info)
 
 - Get Network Config on current block height
