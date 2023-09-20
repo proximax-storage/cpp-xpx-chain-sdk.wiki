@@ -1,4 +1,4 @@
-### Get Liquidity Provider info for a given public key
+### Get Liquidity Provider info for a given provider key
 * Following parameters required:
   * **Key** - provider key to get info from
 * Return - liquidity provider class
