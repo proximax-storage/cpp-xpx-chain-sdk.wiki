@@ -16,6 +16,12 @@
 - Get Block info for a given block height
 - Get an array of Block info for a given block height and limit
 
+### [Mosaic gets](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Get-Mosaic-info)
+
+- Get Mosaic info for a given Mosaic ID
+- Get an array of Mosaic info of multiple Mosaics
+- Get an array of Mosaic name of multiple Mosaics
+
 ### [Network gets](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Get-Network-info)
 
 - Get Network Config on current block height
