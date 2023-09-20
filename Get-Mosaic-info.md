@@ -45,7 +45,7 @@ int main()
 
 ### Get an array of Mosaic info of multiple Mosaics
 * Following parameters required:
-  * **vector\<MosaicID\>MosaicID** - mosaic identifiers to get info from
+  * **vector\<MosaicIDs\>MosaicID** - mosaic identifiers to get info from
 * Return - array of mosaic info class
 ```cpp
 #include <xpxchaincpp/sdk.h>
@@ -75,7 +75,7 @@ int main()
 
 ### Get an array of Mosaic name of multiple Mosaics
 * Following parameters required:
-  * **vector\<MosaicID\>MosaicID** - mosaic identifiers to get info from
+  * **vector\<MosaicIDs\>MosaicID** - mosaic identifiers to get info from
 * Return - array of mosaic name class
 ```cpp
 #include <xpxchaincpp/sdk.h>
