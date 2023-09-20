@@ -37,3 +37,8 @@
 - Get Network info
 - Get Network version on current block height
 - Get Network version for a given block height
+
+### [Liquidity Provider gets](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Get-Liquidity-Provider-info)
+
+- Get Liquidity Provider info for a given provider key
+- Get Liquidity Provider pagination info
