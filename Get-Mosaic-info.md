@@ -68,7 +68,7 @@ int main()
 
   auto mosaicInfos = client->mosaics()->getMosaicInfos(mosaicIDs).mosaics;
   for (auto& mosaicInfo : mosaicInfos) {
-    std::cout << mosaicInfo.data.amount << std::endl;
+    std::cout << mosaicInfo.data.mosaicId << std::endl;
   }
   return 0;
 }
@@ -91,15 +91,15 @@ int main()
   config.nodeAddress = "127.0.0.1";
   config.port = "3000";
   
-  std::string accountAddress = "SDHDCKRVH4NXSKIRX3M7PLPMP6F4O3Z3JUWKJHLB";
+  xpx_chain_sdk::MosaicId mosaicID1 = 992621222383397347;
+  xpx_chain_sdk::MosaicId mosaicID2 = 2761073989369673764;
 
   auto client = xpx_chain_sdk::getClient(config);
-  auto mosaicIDs = client->account()->getAccountInfo(accountAddress).mosaics;
+  std::vector<xpx_chain_sdk::MosaicId> mosaicIDs = {mosaicID1, mosaicID2};
 
   auto mosaicNames = client->mosaics()->getMosaicsNames(mosaicIDs).names;
-
   for (auto& mosaicName : mosaicNames) {
-    std::cout << mosaicName.mosaicID << std::endl;
+    std::cout << mosaicName.mosaicId << std::endl;
   }
   return 0;
 }
