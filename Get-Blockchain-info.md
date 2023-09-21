@@ -146,7 +146,6 @@ int main()
   auto blocks = client->blockchain()->getBlocksByHeightWithLimit(height - 1, 25).blocks;
   for (auto& block : blocks) {
     std::cout << block.data.signature << std::endl;
-    std::cout << block.data.hash << std::endl;
   }
   return 0;
 }
