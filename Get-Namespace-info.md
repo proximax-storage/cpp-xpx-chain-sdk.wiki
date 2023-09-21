@@ -187,12 +187,11 @@ int main()
   config.nodeAddress = "127.0.0.1";
   config.port = "3000";
   
-  std::string accountAddress = "SDHDCKRVH4NXSKIRX3M7PLPMP6F4O3Z3JUWKJHLB";
+  std::string namespaceID1 = "BFFB42A19116BDF6";
+  std::string namespaceID2 = "BFFB42A19116BDF6";
 
   auto client = xpx_chain_sdk::getClient(config);
-  auto namespaceInfos = client->namespaces()->getNamespaceInfoByAccount(accountAddress).namespaceInfos;
-  
-  std::vector<std::string> namespaceIDs{namespaceInfos[0].meta.id, namespaceInfos[1].meta.id};
+  std::vector<std::string> namespaceIDs{namespaceID1, namespaceID2};
 
   auto namespaceNames = client->namespaces()->getNamespaceNames(namespaceIDs).names;
   for (auto& namespaceName : namespaceNames) {
