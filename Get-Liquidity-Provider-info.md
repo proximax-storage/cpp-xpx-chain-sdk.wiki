@@ -1,4 +1,4 @@
-### Get Liquidity Provider info for a given provider key
+### Get Liquidity Provider info for a given provider key **_NOT WORKING_**
 * Following parameters required:
   * **Key** - provider key to get info from
 * Return - liquidity provider class
@@ -53,7 +53,7 @@ int main()
 }
 ```
 
-### Get Liquidity Provider pagination info
+### Get Liquidity Provider pagination info **_NOT WORKING_**
 * Return - liquidity provider page class
   * multiple liquidity providers
     * Array of liquidity provider class
