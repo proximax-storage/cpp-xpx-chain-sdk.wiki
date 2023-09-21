@@ -27,7 +27,7 @@ int main()
 }
 ```
 
-### Get an array of Namespace info of multiple accounts
+### Get an array of Namespace info of multiple accounts **_NOT WORKING_**
 * Following parameters required:
   * **vector\<string\>Addresses** - public addresses to get info from
 * Return - Array of Namespace info
