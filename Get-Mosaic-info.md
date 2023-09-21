@@ -59,20 +59,16 @@ int main()
   xpx_chain_sdk::Config config = xpx_chain_sdk::GetConfig();
   config.nodeAddress = "127.0.0.1";
   config.port = "3000";
-  
-  std::string accountAddress = "SDHDCKRVH4NXSKIRX3M7PLPMP6F4O3Z3JUWKJHLB";
+
+  mosaicID1 = 992621222383397347;
+  mosaicID2 = 2761073989369673764;
 
   auto client = xpx_chain_sdk::getClient(config);
-  auto mosaics = client->account()->getAccountInfo(accountAddress).mosaics;
-  vector<uint64_t> mosaicIDs;
+  std::vector<xpx_chain_sdk::MosaicId> mosaicIDs = {mosaicID1, mosaicID2};
 
-  for (auto& mosaic : mosaics) {
-    mosaicIDs.push_back(mosaic.id);
-  }
-
-  auto mosaicInfos = client->mosaics()->getMosaicInfos(mosaicIDs);
+  auto mosaicInfos = client->mosaics()->getMosaicInfos(mosaicIDs).mosaics;
   for (auto& mosaicInfo : mosaicInfos) {
-    std::cout << mosaicInfo.data.mosaicId << std::endl;
+    std::cout << mosaicInfo.data.amount << std::endl;
   }
   return 0;
 }
