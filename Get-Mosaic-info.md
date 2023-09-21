@@ -35,7 +35,7 @@ int main()
 
   auto mosaicProperties = mosaicInfo.data.properties;
   for (auto& mosaicProperty : mosaicProperties) {
-    std::cout << mosaicProperty.id << std::endl;
+    std::cout << mosaicProperty.value << std::endl;
   }
 
   std::cout << mosaicInfo.meta.id << std::endl;
