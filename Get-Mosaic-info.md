@@ -28,7 +28,7 @@ int main()
   auto mosaicID = client->account()->getAccountInfo(accountAddress).mosaics[0].id;
 
   auto mosaicInfo = client->mosaics()->getMosaicInfo(mosaicID);
-  std::cout << mosaicInfo.data.mosaicID << std::endl;
+  std::cout << mosaicInfo.data.mosaicId << std::endl;
   std::cout << mosaicInfo.data.amount << std::endl;
   std::cout << mosaicInfo.data.height << std::endl;
   std::cout << mosaicInfo.data.owner << std::endl;
