@@ -60,8 +60,8 @@ int main()
   config.nodeAddress = "127.0.0.1";
   config.port = "3000";
 
-  mosaicID1 = 992621222383397347;
-  mosaicID2 = 2761073989369673764;
+  xpx_chain_sdk::MosaicId mosaicID1 = 992621222383397347;
+  xpx_chain_sdk::MosaicId mosaicID2 = 2761073989369673764;
 
   auto client = xpx_chain_sdk::getClient(config);
   std::vector<xpx_chain_sdk::MosaicId> mosaicIDs = {mosaicID1, mosaicID2};
