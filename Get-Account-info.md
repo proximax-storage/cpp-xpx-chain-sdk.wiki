@@ -37,7 +37,7 @@ int main()
 }
 ```
 
-### Get an array of Account info of multiple accounts
+### Get an array of Account info of multiple accounts **_NOT WORKING_**
 * Following parameters required:
   * **vector\<string\>Addresses** - public addresses to get info from
 * Return - array of account info class
@@ -68,7 +68,7 @@ int main()
 }
 ```
 
-### Get Account properties for a given Account ID
+### Get Account properties for a given Account ID **_NOT WORKING_**
 * Following parameters required:
   * **Address** - public address to get info from
 * Return - property class
@@ -101,7 +101,7 @@ int main()
 }
 ```
 
-### Get an array of Account properties of multiple accounts
+### Get an array of Account properties of multiple accounts **_NOT WORKING_**
 * Following parameters required:
   * **vector\<string\>Addresses** - public addresses to get info from
 * Return - array of account properties class
@@ -136,7 +136,7 @@ int main()
 }
 ```
 
-### Get multi-signatures account info for a given Account ID
+### Get multi-signatures account info for a given Account ID **_NOT WORKING_**
 * Following parameters required:
   * **Address** - public address to get info from
 * Return - multi-signatures info class
@@ -182,7 +182,7 @@ int main()
 }
 ```
 
-### Get multi-signatures account graph info for a given Account ID
+### Get multi-signatures account graph info for a given Account ID **_NOT WORKING_**
 * Following parameters required:
   * **Address** - public address to get info from
 * Return - multi-signatures graph class
@@ -213,7 +213,7 @@ int main()
 }
 ```
 
-### Get an array of Account names of multiple accounts
+### Get an array of Account names of multiple accounts **_NOT WORKING_**
 * Following parameters required:
   * **vector\<string\>Addresses** - public addresses to get info from
 * Return - array of account names class
