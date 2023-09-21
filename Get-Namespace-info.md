@@ -88,10 +88,9 @@ int main()
   config.nodeAddress = "127.0.0.1";
   config.port = "3000";
   
-  std::string accountAddress = "SDHDCKRVH4NXSKIRX3M7PLPMP6F4O3Z3JUWKJHLB";
+  xpx_chain_sdk::NamespaceId namespaceID = -4613020131619586570;
 
   auto client = xpx_chain_sdk::getClient(config);
-  auto namespaceID = client->namespaces()->getNamespaceInfoByAccount(accountAddress).namespaceInfos[0].meta.id;
   auto namespaceInfo = client->namespaces()->getNamespaceInfoById(namespaceID);
   
   std::cout << namespaceInfo.data.owner << std::endl;
