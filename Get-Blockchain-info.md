@@ -143,7 +143,7 @@ int main()
   auto client = xpx_chain_sdk::getClient(config);
   auto height = client->blockchain()->getBlockchainHeight();
   
-  auto blocks = client->blockchain()->getBlockByHeightWithLimit(height - 1, 25).blocks;
+  auto blocks = client->blockchain()->getBlocksByHeightWithLimit(height - 1, 25).blocks;
   for (auto& block : blocks) {
     std::cout << block.data.signature << std::endl;
     std::cout << block.data.hash << std::endl;
