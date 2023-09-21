@@ -67,7 +67,7 @@ int main()
 
   auto mosaicInfos = client->mosaics()->getMosaicInfos(mosaicIDs);
   for (auto& mosaicInfo : mosaicInfos) {
-    std::cout << mosaicInfo.data.mosaicID << std::endl;
+    std::cout << mosaicInfo.data.mosaicId << std::endl;
   }
   return 0;
 }
