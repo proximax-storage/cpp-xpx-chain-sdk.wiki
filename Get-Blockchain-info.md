@@ -110,7 +110,7 @@ int main()
   std::cout << block.data.feeMultiplier << std::endl;
   std::cout << block.data.previousBlockHash << std::endl;
   std::cout << block.data.blockTransactionsHash << std::endl;
-  std::cout << block.data.blockReceiptHash << std::endl;
+  std::cout << block.data.blockReceiptsHash << std::endl;
   std::cout << block.data.stateHash << std::endl;
   std::cout << block.data.beneficiaryPublicKey << std::endl;
 
