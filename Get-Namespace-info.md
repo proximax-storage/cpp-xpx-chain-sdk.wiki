@@ -144,7 +144,7 @@ int main()
   config.nodeAddress = "127.0.0.1";
   config.port = "3000";
   
-  std::string hexID = "";
+  std::string hexID = "BFFB42A19116BDF6";
 
   auto client = xpx_chain_sdk::getClient(config);
   auto namespaceInfo = client->namespaces()->getNamespaceInfoByHexId(hexID);
