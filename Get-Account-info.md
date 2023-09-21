@@ -37,7 +37,7 @@ int main()
 }
 ```
 
-### Get an array of Account info of multiple accounts **_NOT WORKING_**
+### Get an array of Account info of multiple accounts
 * Following parameters required:
   * **vector\<string\>Addresses** - public addresses to get info from
 * Return - array of account info class
@@ -55,7 +55,7 @@ int main()
   config.port = "3000";
   
   std::string accountAddress1 = "SDHDCKRVH4NXSKIRX3M7PLPMP6F4O3Z3JUWKJHLB";
-  std::string accountAddress2 = "0455F5326D5C380115E4BAE4B6EB2CEF4F83C3E5C4517494BFE11F5554135CF7";
+  std::string accountAddress2 = "SDHDCKRVH4NXSKIRX3M7PLPMP6F4O3Z3JUWKJHLB";
 
   auto client = xpx_chain_sdk::getClient(config);
   std::vector<std::string> accountAddresses{accountAddress1, accountAddress2};
