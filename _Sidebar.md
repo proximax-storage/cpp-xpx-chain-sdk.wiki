@@ -10,3 +10,4 @@
   * [Get Network info](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Get-Network-info)
   * [Get Liquidity Provider info](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Get-Liquidity-Provider-info)
   * [Transactions](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Transactions-Menu)
+  * [Prepare Blockchain Drive](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Prepare-Blockchain-Drive)
