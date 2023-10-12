@@ -1,5 +1,11 @@
 ### Prepare blockchain drive
-
+* Following parameters required:
+  * **Drive Size**
+  * **Verification Fee Amount**
+  * **Number of Replicators**
+  * **Maximum Fee**
+  * **Deadline**
+  * **Network Identifier**
 
 ```cpp
 #include <xpxchaincpp/sdk.h>
