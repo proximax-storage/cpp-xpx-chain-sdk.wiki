@@ -46,6 +46,8 @@ int main()
 
   account->signTransaction(prepareDriveTransaction.get());
   xpx_chain_sdk::Hash256 hash = prepareDriveTransaction->hash();
+  auto bin = prepareDriveTransaction->binary();
+  client->transactions()->announceNewTransaction(bin);
 
   for (int i = 0; i < sizeof(hash); i++)
   {
