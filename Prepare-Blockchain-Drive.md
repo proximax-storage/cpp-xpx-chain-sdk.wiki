@@ -5,7 +5,7 @@
   * **Number of Replicators**
   * **Maximum Fee**
   * **Deadline**
-  * **Network Identifier**
+  * **Network ID**
 
 ```cpp
 #include <xpxchaincpp/sdk.h>
