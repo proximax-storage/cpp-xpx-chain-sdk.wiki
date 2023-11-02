@@ -11,3 +11,4 @@
   * [Get Liquidity Provider info](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Get-Liquidity-Provider-info)
   * [Transactions](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Transactions-Menu)
     * [Prepare Blockchain Drive](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Prepare-Blockchain-Drive)
+    * [Create Liquidity Provider](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Create-Liquidity-Provider)
