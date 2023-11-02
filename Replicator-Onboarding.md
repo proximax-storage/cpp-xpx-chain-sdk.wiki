@@ -1,4 +1,9 @@
-
+### Replicator onboarding
+* Following parameters required:
+  * **Capacity**
+  * **Maximum Fee**
+  * **Deadline**
+  * **Network ID**
 
 ```cpp
 #include <xpxchaincpp/sdk.h>
