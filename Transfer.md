@@ -1,4 +1,4 @@
-### Transfer [Failure_Core_Insufficient_Balance]
+### Transfer
 * Following parameters required:
   * **Recipient Address**
   * **Mosaics**
