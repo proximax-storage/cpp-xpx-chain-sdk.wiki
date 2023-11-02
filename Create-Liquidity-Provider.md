@@ -1,3 +1,16 @@
+* Following parameters required:
+  * **Provider Mosaic ID**
+  * **Currency Deposit**
+  * **Initial Mosaics Minting**
+  * **Slashing Period**
+  * **Window Size**
+  * **Slashing Account**
+  * **Alpha**
+  * **Beta**
+  * **Maximum Fee**
+  * **Deadline**
+  * **Network ID**
+
 ```cpp
 #include <xpxchaincpp/sdk.h>
 #include <iostream>
