@@ -1,4 +1,4 @@
-### Replicator onboarding
+### Replicator onboarding [Failure_Core_Insufficient_Balance]
 * Following parameters required:
   * **Capacity**
   * **Maximum Fee**
