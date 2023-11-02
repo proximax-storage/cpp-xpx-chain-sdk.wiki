@@ -13,3 +13,4 @@
     * [Create Liquidity Provider](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Create-Liquidity-Provider)
     * [Prepare Blockchain Drive](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Prepare-Blockchain-Drive)
     * [Data Modification](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Data-Modification)
+    * [Create Download Channel](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Create-Download-Channel)
