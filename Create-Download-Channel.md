@@ -1,4 +1,4 @@
-### Create Download Channel [Failure_Storage_No_Replicator]
+### Create Download Channel
 * Following parameters required:
   * **Drive Key**
   * **Download Size**
