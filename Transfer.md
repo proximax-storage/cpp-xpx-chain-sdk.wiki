@@ -1,4 +1,11 @@
-
+### Transfer
+* Following parameters required:
+  * **Recipient Address**
+  * **Mosaics**
+  * **Raw Buffer Message**
+  * **Maximum Fee**
+  * **Deadline**
+  * **Network ID**
 
 ```cpp
 #include <xpxchaincpp/sdk.h>
