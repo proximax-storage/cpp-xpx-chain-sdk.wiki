@@ -1,3 +1,4 @@
+### Create liquidity provider
 * Following parameters required:
   * **Provider Mosaic ID**
   * **Currency Deposit**
