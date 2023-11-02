@@ -1,3 +1,14 @@
+### Create Download Channel [Failure_Storage_No_Replicator]
+* Following parameters required:
+  * **Drive Key**
+  * **Download Size**
+  * **Feedback Fee**
+  * **Size of Public Key List**
+  * **Public Key List**
+  * **Maximum Fee**
+  * **Deadline**
+  * **Network ID**
+
 ```cpp
 #include <xpxchaincpp/sdk.h>
 #include <iostream>
