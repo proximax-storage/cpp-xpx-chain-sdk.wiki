@@ -1,6 +1,7 @@
 # Get cpp-xpx-chain-sdk
 ```shell
-git clone git@github.com:proximax-storage/cpp-xpx-storage-sdk.git
+git clone https://github.com/proximax-storage/cpp-xpx-chain-sdk.git
+cd cpp-xpx-chain-sdk
 git submodule update --init --recursive --remote
 ```
 
