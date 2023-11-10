@@ -29,6 +29,7 @@ int main()
   auto client = xpx_chain_sdk::getClient(config);
 
   xpx_chain_sdk::Key driveKey;
+  // GET/bcdrives
   xpx_chain_sdk::ParseHexStringIntoContainer("DE86F322B5D39CD579565D6D17F4FED0AA0878EC8CF8B14E873C5B1D3D10593A", 64, driveKey);
   uint64_t downloadSize = 1000;
   xpx_chain_sdk::Amount feedbackFeeAmount = 10;
