@@ -1,4 +1,11 @@
 ### Download Payment
+* Following parameters required:
+  * **Download Channel ID**
+  * **Download Size**
+  * **Feedback Fee**
+  * **Maximum Fee**
+  * **Deadline**
+  * **Network ID**
 
 ```cpp
 #include <xpxchaincpp/sdk.h>
