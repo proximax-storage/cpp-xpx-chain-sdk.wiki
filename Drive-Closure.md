@@ -1,4 +1,9 @@
 ### Drive Closure
+* Following parameters required:
+  * **Drive Key**
+  * **Maximum Fee**
+  * **Deadline**
+  * **Network ID**
 
 ```cpp
 #include <xpxchaincpp/sdk.h>
