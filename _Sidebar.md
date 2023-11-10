@@ -18,3 +18,4 @@
     * [Deploy Contract](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Deploy-Contract)
     * [Create Download Channel](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Create-Download-Channel)
     * [Download Payment](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Download-Payment)
+    * [Drive Closure](https://github.com/proximax-storage/cpp-xpx-chain-sdk/wiki/Drive-Closure)
