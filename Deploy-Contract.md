@@ -1,4 +1,21 @@
 ### Deploy Contract
+* Following parameters required:
+  * **Drive Key**
+  * **File Name**
+  * **Function Name**
+  * **Actual Arguments**
+  * **Execution Call Payment**
+  * **Download Call Payment**
+  * **Service Payments**
+  * **Automatic Executions File Name**
+  * **Automatic Executions Function Name**
+  * **Automatic Executions Call Payment**
+  * **Automatic Download Call Payment**
+  * **Automatic Executions Number**
+  * **Assignee**
+  * **Maximum Fee**
+  * **Deadline**
+  * **Network ID**
 
 ```cpp
 #include <xpxchaincpp/sdk.h>
